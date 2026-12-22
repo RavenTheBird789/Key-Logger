@@ -35,3 +35,4 @@ alias keylog="python3 key_logger.py"
 Notes:
 * KeyboardInturrupt (Ctrl + C) can be used to terminate the program easily within the terminal session
 * It is highly recommended to use a burner email/Google account for configuring the .env text file variables values for this tool
+* The SMTP server is configured to gmail by default, but this can be changed by modifying the source code if the user desires to use an alternative emailing service
