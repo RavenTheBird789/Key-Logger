@@ -26,7 +26,7 @@ To run
 python3 key_logger.py
 ```
 
-Optional shortcut
+Optional shortcut (in bash)
 
 ```bash
 alias keylog="python3 key_logger.py"
